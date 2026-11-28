@@ -2,15 +2,15 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 46 条 DeepSeek V4.1 Flash 1017 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 V4.1 Flash 一键 **复刻**。第一次写 V4.1 Flash 提示词？先看 [提示词写法](prompt-guide.md)。
+共 49 条 DeepSeek V4.1 Flash 1017 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 V4.1 Flash 一键 **复刻**。第一次写 V4.1 Flash 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子，提示词就在其中；部分作者把完整提示词放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (15)
+- [3D 场景](#3d-scene) (16)
 - [动效](#motion-graphics) (1)
 - [游戏](#game) (8)
 - [发布片](#launch-film) (2)
-- [测试对比](#comparison) (20)
+- [测试对比](#comparison) (22)
 
 <a id="3d-scene"></a>
 
@@ -343,6 +343,16 @@ DeepSeek Harness used:
 Clearly a single M3 Ultra is more than enough, but two gave a boost to prefill and decode speed.
 
 Prompt for interactive pop-up books for children:
+```
+
+### 使用 DeepSeek-V4.1 创作的体素渔夫
+
+[@Italianclownz](https://x.com/Italianclownz/status/2126694907179897281) · [观看](https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2126694907179897281/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2126694907179897281?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-deepseek-v4.1-flash-1017&utm_content=prompt-index)
+
+```text
+One shot prompt in Deepseek v4.1 Flash 1017 using 2x AMD Gorgons, 1k prefill holds up to 81k tokens. Still enhancing this. 
+
+Voxel Fisherman
 ```
 
 <a id="motion-graphics"></a>
@@ -1040,4 +1050,27 @@ That’s what impressed me about Hy4, not just generating code, but turning a co
 tested through https://t.co/TbiyKOrnuz with @WorkBuddy_AI, using Hy4 from @TencentHunyuan
 
 what do you think?
+```
+
+### 旋转的地球与环绕运行的月球
+
+[@Sloemo_dzn](https://x.com/Sloemo_dzn/status/2126423003915497567) · [观看](https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2126423003915497567/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2126423003915497567?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-deepseek-v4.1-flash-1017&utm_content=prompt-index)
+
+```text
+i used a skill i made recently and i gave it a prompt "make an earth spinning and a moon orbiting around it"
+used deepseek v4.1 flash 1017 and tencent hy4 on @gmi_cloud 
+
+left : deepseek on max effort completed in 38m 12s and costed 0.26$ usd
+right: hy4 on high effort completed in 30m 57s and costed 0.53$ usd
+```
+
+### AI 生成的微型数据中心
+
+[@Sloemo_dzn](https://x.com/Sloemo_dzn/status/2126447608772362399) · [观看](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126447608772362399/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2126447608772362399?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-deepseek-v4.1-flash-1017&utm_content=prompt-index)
+
+```text
+Heres another comparison of Deepseek v4.1 flash 1017 and Kimi k3.1 pro on @gmi_cloud using my skill isom3trics with the prompt "set goal and make me a mini data center"
+
+left is deepseek v4.1 flash 1017 which costed 0.39$ .
+right is kimi k3.1 pro which costed 3.49$ .
 ```
