@@ -6185,5 +6185,77 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2126694907179897281/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2126694907179897281"
+ },
+ {
+  "id": "2126810566308077797",
+  "title": "Civilization-style strategy game with competing AIs",
+  "title_zh": "四款AI角逐的文明风格策略游戏",
+  "category": "game",
+  "author": {
+   "handle": "marco_hilty",
+   "name": "Marco Hilty"
+  },
+  "postUrl": "https://x.com/marco_hilty/status/2126810566308077797",
+  "createdAt": "2026-11-28T22:48:47.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2126810566308077797/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2126810566308077797/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2126810566308077797"
+ },
+ {
+  "id": "2127096004721696994",
+  "title": "Autonomous factory simulation benchmark across AI models",
+  "title_zh": "多款AI模型的自主工厂模拟对比",
+  "category": "comparison",
+  "author": {
+   "handle": "AlicanKiraz0",
+   "name": "Alican Kiraz"
+  },
+  "postUrl": "https://x.com/AlicanKiraz0/status/2127096004721696994",
+  "createdAt": "2026-11-29T17:43:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2127096004721696994/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2127096004721696994/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2127096004721696994"
+ },
+ {
+  "id": "2127485663012663579",
+  "title": "Comparison of runtime steering versus weight abliteration",
+  "title_zh": "运行时向量引导与权重消除的对比分析",
+  "category": "comparison",
+  "author": {
+   "handle": "dealignai",
+   "name": "dealign.ai"
+  },
+  "postUrl": "https://x.com/dealignai/status/2127485663012663579",
+  "createdAt": "2026-11-30T19:31:23.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2127485663012663579/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2127485663012663579/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2127485663012663579"
+ },
+ {
+  "id": "2127543346122113072",
+  "title": "Voxel pagoda generated with Inkling-3-mini fine-tune",
+  "title_zh": "Inkling-3-mini微调模型生成的体素宝塔",
+  "category": "3d-scene",
+  "author": {
+   "handle": "KyleHessling1",
+   "name": "Kyle Hessling"
+  },
+  "postUrl": "https://x.com/KyleHessling1/status/2127543346122113072",
+  "createdAt": "2026-11-30T23:20:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2127543346122113072/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2127543346122113072/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2127543346122113072"
  }
 ]
