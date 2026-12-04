@@ -6257,5 +6257,60 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2127543346122113072/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2127543346122113072"
+ },
+ {
+  "id": "2128403657976905948",
+  "title": "Zoom from Earth to the Statue of Liberty",
+  "title_zh": "从地球缩放到自由女神像",
+  "category": "3d-scene",
+  "author": {
+   "handle": "analogalok",
+   "name": "Alok"
+  },
+  "postUrl": "https://x.com/analogalok/status/2128403657976905948",
+  "createdAt": "2026-12-03T08:19:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4",
+  "promptShared": true,
+  "promptText": "The model is MiniMax M4 (early preview: M78) and I’m 🤯\n\nHuge thanks to @MiniMax_AI for the early access!\n\nI gave MiniMax Agent ONE prompt on default reasoning: build a realistic single HTML Earth to Statue of Liberty zoom.\n\nIt worked autonomously for ~2 hours and 40 minutes straight without me touching the keyboard once:\n\n- Pulled NYC Open Data + OSM footprints and packed 70,441 actual buildings across NYC and the NJ waterfront\n- Spawned a sub-agent to sculpt the statue, saw it stall, killed its own sub-agent, searched the web, found a real 1M-triangle 3D scan, baked AO, and simplified it to 299k triangles\n- Spun up headless Chromium to visually inspect its own frames, caught issues and fixed all of them.\n\n1 prompt. 295+ tool calls. 173 thinking turns. 2 context compactions.\n\nOutput: one single 4.39 MB HTML file.\n\nHuge leap over MiniMax M3.1 Flash and night and day compared to M2.\n\nHonestly, the more I test frontier models on prompts like this, the more I wonder if we’re all just living inside someone’s single HTML file.\n\nputting minimax M4 head to head against the current heavy weights such as the Gemini 4 Neon, Gemini 4 Hydrogen, Step 5, DeepSeek V4.1 Flash 1017, and Qwen 4 Max with one shot html prompts.\n\ndropped the entire prompt in the replies.\n\nWhich one should I run first? Should i include any more models in the arena?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128403657976905948"
+ },
+ {
+  "id": "2128532076450218093",
+  "title": "An Apex Formula 1 car model",
+  "title_zh": "Apex一级方程式赛车模型",
+  "category": "3d-scene",
+  "author": {
+   "handle": "0xtobiet_",
+   "name": "𝗧𝗼𝗯𝗶"
+  },
+  "postUrl": "https://x.com/0xtobiet_/status/2128532076450218093",
+  "createdAt": "2026-12-03T16:49:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128532076450218093/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128532076450218093/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128532076450218093"
+ },
+ {
+  "id": "2128565689371841000",
+  "title": "Side by side comparison building arcade games",
+  "title_zh": "并排对比构建街机游戏",
+  "category": "comparison",
+  "author": {
+   "handle": "cleavey1985",
+   "name": "Chris Levy"
+  },
+  "postUrl": "https://x.com/cleavey1985/status/2128565689371841000",
+  "createdAt": "2026-12-03T19:03:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128565689371841000/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128565689371841000/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128565689371841000"
  }
 ]

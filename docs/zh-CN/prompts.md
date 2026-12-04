@@ -2,11 +2,11 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 49 条 DeepSeek V4.1 Flash 1017 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 V4.1 Flash 一键 **复刻**。第一次写 V4.1 Flash 提示词？先看 [提示词写法](prompt-guide.md)。
+共 50 条 DeepSeek V4.1 Flash 1017 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 V4.1 Flash 一键 **复刻**。第一次写 V4.1 Flash 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子，提示词就在其中；部分作者把完整提示词放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (16)
+- [3D 场景](#3d-scene) (17)
 - [动效](#motion-graphics) (1)
 - [游戏](#game) (8)
 - [发布片](#launch-film) (2)
@@ -353,6 +353,38 @@ Prompt for interactive pop-up books for children:
 One shot prompt in Deepseek v4.1 Flash 1017 using 2x AMD Gorgons, 1k prefill holds up to 81k tokens. Still enhancing this. 
 
 Voxel Fisherman
+```
+
+### 从地球缩放到自由女神像
+
+[@analogalok](https://x.com/analogalok/status/2128403657976905948) · [观看](https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128403657976905948?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-deepseek-v4.1-flash-1017&utm_content=prompt-index)
+
+```text
+The model is MiniMax M4 (early preview: M78) and I’m 🤯
+
+Huge thanks to @MiniMax_AI for the early access!
+
+I gave MiniMax Agent ONE prompt on default reasoning: build a realistic single HTML Earth to Statue of Liberty zoom.
+
+It worked autonomously for ~2 hours and 40 minutes straight without me touching the keyboard once:
+
+- Pulled NYC Open Data + OSM footprints and packed 70,441 actual buildings across NYC and the NJ waterfront
+- Spawned a sub-agent to sculpt the statue, saw it stall, killed its own sub-agent, searched the web, found a real 1M-triangle 3D scan, baked AO, and simplified it to 299k triangles
+- Spun up headless Chromium to visually inspect its own frames, caught issues and fixed all of them.
+
+1 prompt. 295+ tool calls. 173 thinking turns. 2 context compactions.
+
+Output: one single 4.39 MB HTML file.
+
+Huge leap over MiniMax M3.1 Flash and night and day compared to M2.
+
+Honestly, the more I test frontier models on prompts like this, the more I wonder if we’re all just living inside someone’s single HTML file.
+
+putting minimax M4 head to head against the current heavy weights such as the Gemini 4 Neon, Gemini 4 Hydrogen, Step 5, DeepSeek V4.1 Flash 1017, and Qwen 4 Max with one shot html prompts.
+
+dropped the entire prompt in the replies.
+
+Which one should I run first? Should i include any more models in the arena?
 ```
 
 <a id="motion-graphics"></a>

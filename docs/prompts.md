@@ -2,11 +2,11 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-49 DeepSeek V4.1 Flash 1017 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with V4.1 Flash on SandBase Lab. New to prompting V4.1 Flash? Start with the [prompt guide](prompt-guide.md).
+50 DeepSeek V4.1 Flash 1017 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with V4.1 Flash on SandBase Lab. New to prompting V4.1 Flash? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators put the full prompt in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (16)
+- [3D scenes](#3d-scene) (17)
 - [Motion graphics](#motion-graphics) (1)
 - [Games](#game) (8)
 - [Launch films](#launch-film) (2)
@@ -353,6 +353,38 @@ Prompt for interactive pop-up books for children:
 One shot prompt in Deepseek v4.1 Flash 1017 using 2x AMD Gorgons, 1k prefill holds up to 81k tokens. Still enhancing this. 
 
 Voxel Fisherman
+```
+
+### Zoom from Earth to the Statue of Liberty
+
+[@analogalok](https://x.com/analogalok/status/2128403657976905948) · [Watch](https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128403657976905948?utm_source=github&utm_medium=docs&utm_campaign=awesome-deepseek-v4.1-flash-1017&utm_content=prompt-index)
+
+```text
+The model is MiniMax M4 (early preview: M78) and I’m 🤯
+
+Huge thanks to @MiniMax_AI for the early access!
+
+I gave MiniMax Agent ONE prompt on default reasoning: build a realistic single HTML Earth to Statue of Liberty zoom.
+
+It worked autonomously for ~2 hours and 40 minutes straight without me touching the keyboard once:
+
+- Pulled NYC Open Data + OSM footprints and packed 70,441 actual buildings across NYC and the NJ waterfront
+- Spawned a sub-agent to sculpt the statue, saw it stall, killed its own sub-agent, searched the web, found a real 1M-triangle 3D scan, baked AO, and simplified it to 299k triangles
+- Spun up headless Chromium to visually inspect its own frames, caught issues and fixed all of them.
+
+1 prompt. 295+ tool calls. 173 thinking turns. 2 context compactions.
+
+Output: one single 4.39 MB HTML file.
+
+Huge leap over MiniMax M3.1 Flash and night and day compared to M2.
+
+Honestly, the more I test frontier models on prompts like this, the more I wonder if we’re all just living inside someone’s single HTML file.
+
+putting minimax M4 head to head against the current heavy weights such as the Gemini 4 Neon, Gemini 4 Hydrogen, Step 5, DeepSeek V4.1 Flash 1017, and Qwen 4 Max with one shot html prompts.
+
+dropped the entire prompt in the replies.
+
+Which one should I run first? Should i include any more models in the arena?
 ```
 
 <a id="motion-graphics"></a>
