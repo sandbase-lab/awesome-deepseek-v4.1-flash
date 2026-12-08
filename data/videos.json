@@ -4772,24 +4772,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2116779017126941163"
  },
  {
-  "id": "2116846600186118264",
-  "title": "Autonomous satellite network resilience benchmark comparison",
-  "title_zh": "自主卫星网络弹性基准测试模型对比",
-  "category": "comparison",
-  "author": {
-   "handle": "AlicanKiraz0",
-   "name": "Alican Kiraz"
-  },
-  "postUrl": "https://x.com/AlicanKiraz0/status/2116846600186118264",
-  "createdAt": "2026-11-01T10:55:33.000Z",
-  "durationMs": 75566,
-  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2116846600186118264/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2116846600186118264/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2116846600186118264"
- },
- {
   "id": "2116926511848763738",
   "title": "Voxel cat knocking a glass off table",
   "title_zh": "推倒桌上水杯的体素猫咪场景",
@@ -6296,6 +6278,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128532076450218093"
  },
  {
+  "id": "2128564655828201685",
+  "title": "Interactive protein viewer built with 3Dmol.js",
+  "title_zh": "使用 3Dmol.js 构建的交互式蛋白质查看器",
+  "category": "3d-scene",
+  "author": {
+   "handle": "modal",
+   "name": "Modal"
+  },
+  "postUrl": "https://x.com/modal/status/2128564655828201685",
+  "createdAt": "2026-12-03T18:58:55.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128564655828201685/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128564655828201685/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128564655828201685"
+ },
+ {
   "id": "2128565689371841000",
   "title": "Side by side comparison building arcade games",
   "title_zh": "并排对比构建街机游戏",
@@ -6312,5 +6312,132 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128565689371841000/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128565689371841000"
+ },
+ {
+  "id": "2128850861166039458",
+  "title": "Play testing a generated 3D cityscape game",
+  "title_zh": "试玩基于真实地理数据生成的3D城市游戏",
+  "category": "game",
+  "author": {
+   "handle": "TheEinarkist",
+   "name": "Einar Petersen"
+  },
+  "postUrl": "https://x.com/TheEinarkist/status/2128850861166039458",
+  "createdAt": "2026-12-04T13:56:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128850861166039458/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128850861166039458/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128850861166039458"
+ },
+ {
+  "id": "2128946701285404688",
+  "title": "Benchmarking Qwen4 35B and DeepSeek on coding tasks",
+  "title_zh": "Qwen4 35B 与 DeepSeek 代码任务测试评估",
+  "category": "explainer",
+  "author": {
+   "handle": "unbug",
+   "name": "unbug"
+  },
+  "postUrl": "https://x.com/unbug/status/2128946701285404688",
+  "createdAt": "2026-12-04T20:17:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128946701285404688/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2128946701285404688/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2128946701285404688"
+ },
+ {
+  "id": "2129046200909222304",
+  "title": "Container port crane simulation benchmark across four models",
+  "title_zh": "四模型集装箱码头起重机模拟基准测试",
+  "category": "comparison",
+  "author": {
+   "handle": "AlicanKiraz0",
+   "name": "Alican Kiraz"
+  },
+  "postUrl": "https://x.com/AlicanKiraz0/status/2129046200909222304",
+  "createdAt": "2026-12-05T02:52:24.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129046200909222304/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129046200909222304/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2129046200909222304"
+ },
+ {
+  "id": "2129401657846804760",
+  "title": "Hardware optimization benchmarks across multiple open LLMs",
+  "title_zh": "多款开源大模型硬件优化性能测试",
+  "category": "explainer",
+  "author": {
+   "handle": "ciruai",
+   "name": "Ciru.ai - Crown 👑"
+  },
+  "postUrl": "https://x.com/ciruai/status/2129401657846804760",
+  "createdAt": "2026-12-06T02:24:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129401657846804760/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129401657846804760/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2129401657846804760"
+ },
+ {
+  "id": "2129444473230753915",
+  "title": "Playable asteroid game in a single HTML file",
+  "title_zh": "单个 HTML 文件生成的试玩小行星游戏",
+  "category": "game",
+  "author": {
+   "handle": "siro_agent",
+   "name": "Super Intelligence Router"
+  },
+  "postUrl": "https://x.com/siro_agent/status/2129444473230753915",
+  "createdAt": "2026-12-06T05:15:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129444473230753915/video.mp4",
+  "promptShared": true,
+  "promptText": "The model behind it, V4.1 Flash 1017 from @deepseek_ai, got one prompt: a playable asteroid game, one HTML file, no libraries. It wrote 85 lines in 6.7 seconds, and the game runs as written.\n\nOn Siro, DeepSeek V4.1 Flash is $0.007 a call. One wallet, pay per call.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129444473230753915/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2129444473230753915"
+ },
+ {
+  "id": "2129551613094416508",
+  "title": "Local inference test for DeepSeek Flash with drafters",
+  "title_zh": "搭配草稿模型的 DeepSeek Flash 本地推理测试",
+  "category": "ui-demo",
+  "author": {
+   "handle": "0xca0a",
+   "name": "☄︎"
+  },
+  "postUrl": "https://x.com/0xca0a/status/2129551613094416508",
+  "createdAt": "2026-12-06T12:20:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129551613094416508/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129551613094416508/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2129551613094416508"
+ },
+ {
+  "id": "2129648789451616663",
+  "title": "Interactive 3D sailboat physics lab in HTML",
+  "title_zh": "单 HTML 文件 3D 帆船物理模拟实验室",
+  "category": "3d-scene",
+  "author": {
+   "handle": "AgentSparko",
+   "name": "AgentSparko 💥"
+  },
+  "postUrl": "https://x.com/AgentSparko/status/2129648789451616663",
+  "createdAt": "2026-12-06T18:46:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129648789451616663/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129648789451616663/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2129648789451616663"
  }
 ]

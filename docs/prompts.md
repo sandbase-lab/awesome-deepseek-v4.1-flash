@@ -2,13 +2,13 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-50 DeepSeek V4.1 Flash 1017 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with V4.1 Flash on SandBase Lab. New to prompting V4.1 Flash? Start with the [prompt guide](prompt-guide.md).
+51 DeepSeek V4.1 Flash 1017 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with V4.1 Flash on SandBase Lab. New to prompting V4.1 Flash? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators put the full prompt in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (17)
 - [Motion graphics](#motion-graphics) (1)
-- [Games](#game) (8)
+- [Games](#game) (9)
 - [Launch films](#launch-film) (2)
 - [Tests & comparisons](#comparison) (22)
 
@@ -613,6 +613,16 @@ VRAM 要求がでかすぎるし、ビジョンも無いし
 Created with @deepseek_ai  V4.1-Flash-1017, DSH + Blender. Prompt was super basic, just create a Diablo 3 style video game using my Blender MCP. 
 
 @teortaxesTex @tianyi @ivanfioravanti
+```
+
+### Playable asteroid game in a single HTML file
+
+[@siro_agent](https://x.com/siro_agent/status/2129444473230753915) · [Watch](https://www.sandbase.ai/lab/media/x/deepseek-v4-1-flash-1017/2129444473230753915/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/deepseek-v4-1-flash-1017/2129444473230753915?utm_source=github&utm_medium=docs&utm_campaign=awesome-deepseek-v4.1-flash-1017&utm_content=prompt-index)
+
+```text
+The model behind it, V4.1 Flash 1017 from @deepseek_ai, got one prompt: a playable asteroid game, one HTML file, no libraries. It wrote 85 lines in 6.7 seconds, and the game runs as written.
+
+On Siro, DeepSeek V4.1 Flash is $0.007 a call. One wallet, pay per call.
 ```
 
 <a id="launch-film"></a>
